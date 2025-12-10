@@ -1,0 +1,30 @@
+{
+    "title" : "SUPER HERO SQUAD",
+    "subtitle" :
+        {
+            "location" : "Hometown: Metro City",
+            "subtitle_separation" : " // ",
+            "date" : "Formed: 2016"
+        },
+    
+    "heroes" : [
+        {
+            "name" : "MOLECULE MAN",
+            "secret_identity" : "Dan Jukes",
+            "age" : "29",
+            "superpowers" : ["radiation resistance, turning tiny, radiation blast"]
+        },
+        {
+            "name" : "MADAME UPPERCUT",
+            "secret_identity" : "Jane Wilson",
+            "age" : "39",
+            "superpowers" : ["million tonne punch, damage resistance, superhuman reflexes"]
+        },
+        {
+            "name" : "ETERNAL FLAME",
+            "secret_identity" : "Unknown",
+            "age" : "unknown",
+            "superpowers" : ["immortality"]
+        }
+    ]
+}
